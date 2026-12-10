@@ -1,0 +1,6 @@
+{
+  "name": "RIDE OR DIE",
+  "description": "A 3D open-world motorcycle action game featuring dual-role AI companion driving and combat support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
